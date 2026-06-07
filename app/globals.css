@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #070b14;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: #e2e8f0;
+  scroll-behavior: smooth;
+}
+
+/* Ambient clinical backdrop: faint grid + radial vital glow */
+body {
+  background-image:
+    radial-gradient(900px 600px at 12% -5%, rgba(10, 163, 191, 0.12), transparent 60%),
+    radial-gradient(800px 700px at 100% 0%, rgba(227, 167, 48, 0.07), transparent 55%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+  background-attachment: fixed;
+}
+
+@layer components {
+  .glass {
+    @apply border border-white/[0.07] bg-white/[0.025] backdrop-blur-xl;
+  }
+  .glass-strong {
+    @apply border border-white/10 bg-ink-800/70 backdrop-blur-xl;
+  }
+  .panel {
+    @apply rounded-2xl glass shadow-[0_8px_40px_-12px_rgba(0,0,0,0.6)];
+  }
+  .hairline {
+    @apply border-white/[0.06];
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-vital-200 via-vital-300 to-caduceus-300;
+  }
+  .mono {
+    font-family: var(--font-mono), ui-monospace, monospace;
+  }
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.32);
+  background-clip: content-box;
+}
+
+::selection {
+  background: rgba(34, 195, 221, 0.28);
+  color: #fff;
+}
+
+/* Utility: thin animated underline for the live "EKG" line */
+.ekg-line {
+  filter: drop-shadow(0 0 6px rgba(34, 195, 221, 0.55));
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.02;
+  z-index: 1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-spin-slow {
+  animation: spin-slow 14s linear infinite;
+}

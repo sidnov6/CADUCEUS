@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#05070d"/>
+  <g opacity="0.9">
+    <path d="M150 30 q-10 10 -8 26 q-30 8 -34 50 q-6 40 6 78 q8 20 36 24 M170 30 q10 10 8 26 q30 8 34 50 q6 40 -6 78 q-8 20 -36 24"
+      fill="none" stroke="#1c2c4a" stroke-width="2"/>
+  </g>
+  <radialGradient id="hot" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#fff4cc"/><stop offset="35%" stop-color="#e3a730"/>
+    <stop offset="70%" stop-color="#b96a16"/><stop offset="100%" stop-color="#5a1d0a" stop-opacity="0"/>
+  </radialGradient>
+  <circle cx="128" cy="96" r="26" fill="url(#hot)"/>
+  <circle cx="160" cy="124" r="14" fill="url(#hot)"/>
+  <circle cx="150" cy="138" r="10" fill="url(#hot)"/>
+  <text x="158" y="92" fill="#f1d68f" font-family="monospace" font-size="9">SUVmax 11.4</text>
+  <text x="10" y="18" fill="#54dcf0" font-family="monospace" font-size="10">PET/CT · MIP</text>
+  <text x="10" y="210" fill="#5b6b8c" font-family="monospace" font-size="9">FDG · whole body</text>
+</svg>

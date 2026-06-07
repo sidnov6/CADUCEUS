@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs>
+    <radialGradient id="ga" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1b2740"/><stop offset="100%" stop-color="#070b14"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#ga)"/>
+  <ellipse cx="160" cy="112" rx="126" ry="84" fill="#0d1526" stroke="#2c3e63" stroke-width="2"/>
+  <path d="M70 100 q34 -36 86 -24 q26 36 4 76 q-58 16 -90 -52z" fill="#16233f" stroke="#3a517d" stroke-width="1.4"/>
+  <circle cx="104" cy="92" r="15" fill="#fb7185" opacity="0.75"/>
+  <circle cx="128" cy="108" r="9" fill="#fb7185" opacity="0.6"/>
+  <circle cx="92" cy="116" r="7" fill="#fb7185" opacity="0.55"/>
+  <text x="150" y="86" fill="#fda4af" font-family="monospace" font-size="9">hepatic mets</text>
+  <ellipse cx="200" cy="120" rx="20" ry="26" fill="#101b30" stroke="#3a517d"/>
+  <circle cx="160" cy="150" r="12" fill="#101b30" stroke="#3a517d"/>
+  <text x="10" y="18" fill="#54dcf0" font-family="monospace" font-size="10">CT ABDOMEN · portal venous</text>
+</svg>

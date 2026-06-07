@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1b2740"/><stop offset="100%" stop-color="#070b14"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#g)"/>
+  <ellipse cx="160" cy="120" rx="120" ry="78" fill="none" stroke="#2c3e63" stroke-width="2"/>
+  <path d="M70 110 q40 -55 90 -45 q-30 50 -10 95 q-55 5 -80 -50z" fill="#0f1830" stroke="#3a517d" stroke-width="1.5"/>
+  <path d="M250 110 q-40 -55 -90 -45 q30 50 10 95 q55 5 80 -50z" fill="#0f1830" stroke="#3a517d" stroke-width="1.5"/>
+  <ellipse cx="160" cy="150" rx="22" ry="30" fill="#16233f" stroke="#3a517d" stroke-width="1.2"/>
+  <circle cx="108" cy="92" r="13" fill="#e3a730" opacity="0.85"/>
+  <circle cx="108" cy="92" r="20" fill="none" stroke="#e3a730" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="132" y="90" fill="#f1d68f" font-family="monospace" font-size="9">RUL mass 3.2cm</text>
+  <circle cx="168" cy="120" r="5" fill="#fb7185" opacity="0.8"/>
+  <circle cx="150" cy="132" r="4" fill="#fb7185" opacity="0.7"/>
+  <text x="10" y="18" fill="#54dcf0" font-family="monospace" font-size="10">CT CHEST · axial</text>
+  <text x="10" y="210" fill="#5b6b8c" font-family="monospace" font-size="9">W:400 L:40</text>
+</svg>
